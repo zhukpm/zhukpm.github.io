@@ -19,11 +19,11 @@
 <title>CV – Viacheslav Zhukov</title>
 <meta charset="utf-8"/>
 <meta content="Viacheslav Zhukov" property="og:site_name"/>
-<meta content="CV, Resume, Machine Learning Engineer, Software Engineer, AI Engineer" name="keywords"/>
+<meta content="CV, Resume, Lead Machine Learning Engineer, AI Agents, LLM Post-Training, Human-in-the-Loop, Software Engineer, AI Engineer" name="keywords"/>
 <meta content="CV - Viacheslav Zhukov" property="og:title"/>
 <meta content="article" property="og:type"/>
-<meta content="CV of Viacheslav Zhukov, Sr. Machine Learning Engineer, Software Engineer, AI Engineer" name="description"/>
-<meta content="CV of Viacheslav Zhukov, Sr. Machine Learning Engineer, Software Engineer, AI Engineer" property="og:description"/>
+<meta content="CV of Viacheslav Zhukov — Lead ML Engineer working on AI agents, LLM post-training, evaluation, and human-in-the-loop systems." name="description"/>
+<meta content="CV of Viacheslav Zhukov — Lead ML Engineer working on AI agents, LLM post-training, evaluation, and human-in-the-loop systems." property="og:description"/>
 <meta content="https://vzhukov.dev/og-image.png" property="og:image"/>
 <meta content="https://vzhukov.dev/cv" property="og:url"/>
 <meta content="#1F3683" name="theme-color"/>
@@ -43,63 +43,90 @@
 <main id="content">
 <h1><span class="caps">CV</span></h1>
 <section class="key-text-content">
-<p><strong><span class="caps">TL</span>;<span class="caps">DR</span>:</strong> I build <span class="caps">AI</span> stuff, break it, fix it, and teach machines (and sometimes humans) to be slightly less dumb. 
-Currently making LLMs act and behave themselves.</p>
+<p><strong>Lead <span class="caps">ML</span> Engineer</strong> · <span class="caps">AI</span> agents, <span class="caps">LLM</span> post-training, human-in-the-loop systems · Porto, Portugal</p>
+<blockquote>
+<p><strong><span class="caps">TL</span>;<span class="caps">DR</span>:</strong> I build <span class="caps">AI</span> agents, measure how they fail, and fix whichever of us turned out to be wrong. I led the <span class="caps">ML</span> team behind an <span class="caps">AI</span> + human experts product from its first agents to public launch; now I build agents that fine-tune models — and the evals that keep them honest.</p>
+</blockquote>
+<p><strong>Selected work:</strong> <a href="https://www.producthunt.com/products/tendem-by-toloka">#3 Product of the Day on Product Hunt</a> · <a href="https://toloka.ai/platform/post-training">Post-training platform</a> · <a href="https://arxiv.org/abs/2602.01119">Tendem paper (arXiv)</a> · <a href="https://toloka.ai/experts-via-mcp">Experts via <span class="caps">MCP</span></a> · <a href="https://toloka.ai/blog/what-one-epoch-of-our-ots-enterprise-rl-data-does-for-qwen3.5-27b/">Enterprise <span class="caps">RL</span> study</a> · <a href="/">Technical blog</a></p>
+<h2 id="where-ive-been-breaking-things">Where I’ve Been Breaking Things</h2>
+<h3 id="toloka-2022-present">Toloka <em>(2022 – present)</em></h3>
+<h4 id="lead-ml-engineer-2026-present">Lead <span class="caps">ML</span> Engineer <em>(2026 – present)</em></h4>
+<p><strong><a href="https://toloka.ai/platform/post-training">Post-training platform</a></strong> — <em>agents that fine-tune open models for clients</em></p>
+<ul>
+<li>Architected an end-to-end multi-agent fine-tuning system: one agent scopes the work with the client while another plans experiments, runs training, evaluates results, and writes the report — coordinating sub-agents for parallel work over a shared <span class="caps">ML</span> knowledge base.</li>
+<li>Built realistic product evaluation: end-to-end jobs run through the actual product and scored on held-out data the agents never saw, with deliberately broken requests mixed in. An agent that grades its own homework is a generous grader.</li>
+<li>Evaluated autonomous research agents: handed frontier models a goal and a <span class="caps">GPU</span> budget, audited what they actually did with both, and distilled the lessons into team playbooks.</li>
+<li>Ran multiple <span class="caps">RL</span> and fine-tuning studies on open-weight models (LoRA vs. full fine-tuning, transfer to unseen tasks). Honestly, that was the funniest part…</li>
+</ul>
+<p><strong><a href="https://tendem.ai">Tendem</a></strong> — <em><span class="caps">AI</span> agents and human experts collaborating on the same task</em></p>
+<ul>
+<li>Led the <span class="caps">ML</span> team through public launch: set technical direction, ran planning and reviews, and stayed hands-on shipping production code.</li>
+<li>Led the redesign of the orchestrator that scopes tasks with customers, splits execution between <span class="caps">AI</span> and human experts, and routes the parts where being wrong is expensive to humans.</li>
+<li>Designed and co-built the <a href="https://toloka.ai/experts-via-mcp"><span class="caps">MCP</span> connector</a> so assistants like Claude, ChatGPT, and Cursor can call a human expert like any other tool <em>(the human is the one with the high latency)</em>.</li>
+<li>Owned production reliability for the <span class="caps">LLM</span> stack: multi-provider model routing and fallbacks, alerting, and on-call tooling — including an agent that repairs other agents’ stuck runs.</li>
+<li>Partnered with product and design on new offerings: specs, pricing design, <span class="caps">UX</span> mockups, and demand research.</li>
+</ul>
+<h4 id="senior-ml-engineer-2024-2026">Senior <span class="caps">ML</span> Engineer <em>(2024 – 2026)</em></h4>
+<ul>
+<li>Built the core toolset for production agents — web research, code execution, files, images, and deep research — plus the unglamorous plumbing (timeouts, retries, truncation) that decides whether an agent actually finishes.</li>
+<li>Built and shipped upfront task pricing: an estimation agent backed by a classic <span class="caps">ML</span> model, rolled out in stages and recalibrated against real outcomes.</li>
+<li>Built agent evaluation infrastructure: routing and moderation benchmarks, a harness for public benchmarks, and trace visualization.</li>
+<li>Earlier: built automated red-teaming for policy adherence <em>(models follow their policies until someone asks nicely)</em>, plus tooling that speeds up human labeling and catches synthetic content sneaking into training data.</li>
+</ul>
+<h4 id="ml-engineer-2022-2024"><span class="caps">ML</span> Engineer <em>(2022 – 2024)</em></h4>
+<ul>
+<li>Built multilingual content moderation models, hybrid services pairing <span class="caps">ML</span> models with human review, and parts of an AutoML platform <em>(funny story, but a few years later, the answer to “who trains the models?” became “an agent” — see above)</em>.</li>
+</ul>
+<h3 id="rudn-university-2014-2021"><span class="caps">RUDN</span> University <em>(2014 – 2021)</em></h3>
+<h4 id="teaching-research">Teaching <span class="amp">&amp;</span> Research</h4>
+<ul>
+<li>Taught <span class="caps">CS</span> students data analysis and how computers think <em>(spoiler: they don’t; I’m talking about the computers; however…)</em>.</li>
+<li>Created an online course that attracted 5,000+ students and published research on <span class="caps">NLP</span> and <span class="caps">ML</span> in biomedicine.</li>
+<li>Won “Favorite <span class="caps">TA</span>” — probably because I explained recursion using memes.</li>
+</ul>
+<h3 id="earlier-2011-2013">Earlier <em>(2011 – 2013)</em></h3>
+<ul>
+<li>Software engineer at a research center (2012–2013), and <span class="caps">QA</span> engineer at Performance Lab (2011–2012), where rewriting <span class="caps">SQL</span> queries cut a test cycle from 3 days to 6 hours.</li>
+</ul>
 <h2 id="what-i-play-with">What I Play With</h2>
 <ul>
-<li><strong>Languages:</strong> Python (my main squeeze), C++, and a long tail of others when needed</li>
-<li><strong><span class="caps">ML</span> Magic:</strong> Everything from transformers to making LLMs not say weird things (<span class="caps">RAG</span>, <span class="caps">RLHF</span>, fine-tuning, the whole shebang)</li>
-<li><strong>Infrastructure:</strong> Cloud stuff, Docker/K8s, and whatever it takes to keep models running in production</li>
+<li><strong>Agents:</strong> multi-agent orchestration, tool <span class="amp">&amp;</span> <span class="caps">MCP</span> design, context engineering, human-in-the-loop systems</li>
+<li><strong>Evaluation:</strong> benchmark design, held-out <span class="amp">&amp;</span> paired comparisons, confidence intervals, <span class="caps">LLM</span> judges — because “it feels smarter” is not a metric</li>
+<li><strong>Models:</strong> <span class="caps">LLM</span> post-training (<span class="caps">SFT</span>, LoRA, <span class="caps">RL</span> with <span class="caps">GRPO</span>), transformers, and classic <span class="caps">ML</span> for the cases where an <span class="caps">LLM</span> is just the expensive way to be wrong</li>
+<li><strong>Engineering:</strong> Python (daily), C++ (voluntarily), Docker/K8s, cloud, <span class="caps">GPU</span> clusters, observability. (<em>I’m kidding; my real stack is Claude Code, Antigravity, Codex, and the patience to read error messages and the <span class="caps">LLM</span> saying “Yes, you’re right” over and over again</em>)</li>
+<li><strong>Leadership:</strong> small teams, technical direction, and writing things down so nobody has to ask twice (<em>vision</em> is my cornerstone belief)</li>
 </ul>
-<h2 id="where-ive-been-breaking-things">Where I’ve Been Breaking Things</h2>
-<h3 id="currently-making-ai-agents-less-chaotic-toloka">Currently: Making <span class="caps">AI</span> Agents Less Chaotic @ Toloka</h3>
-<p><strong>Senior <span class="caps">ML</span> Engineer (2024 - now)</strong></p>
+<h2 id="published-some-stuff">Published Some Stuff</h2>
 <ul>
-<li>Making <span class="caps">AI</span> agents actually follow system prompts, at scale (when there are thousands of prompts, I mean)</li>
-<li>Building tools that help humans label data faster (and catch <span class="caps">AI</span> trying to sneak synthetic content into training sets)</li>
-<li>Generally making sure <span class="caps">AI</span> doesn’t go rogue on production</li>
+<li><strong><a href="https://arxiv.org/abs/2602.01119">Tendem: A Hybrid <span class="caps">AI</span>+Human Platform</a></strong> (arXiv, 2026) — co-author</li>
+<li><strong>On the blog:</strong> <a href="https://vzhukov.dev/posts/2025/fitting-the-player-ranking-model-a-maximum-likelihood-approach">Fitting the Player Ranking Model: A Maximum Likelihood Approach</a> · <a href="https://vzhukov.dev/posts/2026/few-shot-techniques-for-text-classification-using-llms">Few-Shot Techniques for Text Classification Using LLMs</a></li>
+<li><strong>Earlier research:</strong> papers on <span class="caps">ML</span> in medicine, text classification, and predicting biological properties — on ResearchGate, if you’re into that kind of bedtime reading</li>
+<li><strong>And even:</strong> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11028144/">Imbalances in cellular immunological parameters in blood predetermine tumor onset in a natural mouse model of breast cancer</a> <em>(Cancer Immunology, Immunotherapy, 2019)</em> — yes, that’s the mice paper</li>
 </ul>
-<p><strong><span class="caps">ML</span> Engineer (2022 - 2024)</strong></p>
+<h2 id="built-for-fun">Built for Fun</h2>
 <ul>
-<li>Built content moderation models that work across multiple languages (because bad content is unfortunately multilingual)</li>
-<li>Made <span class="caps">ML</span> services that combine <span class="caps">AI</span> smarts with human sanity checks</li>
-<li>Helped create an auto-<span class="caps">ML</span> platform - because who has time to train models manually now?</li>
-</ul>
-<h3 id="previously-teaching-humans-and-sometimes-machines-rudn-university">Previously: Teaching Humans (and sometimes machines) @ <span class="caps">RUDN</span> University</h3>
-<p><strong>Various Roles (2014 - 2021)</strong></p>
-<ul>
-<li>Taught <span class="caps">CS</span> students about data analysis and how computers think (spoiler: they don’t; I’m talking about the computers; however…)</li>
-<li>Published research papers about <span class="caps">NLP</span> and <span class="caps">ML</span> in biomedicine</li>
-<li>Created an online course that somehow attracted 5,000+ students</li>
-<li>Won “Favorite <span class="caps">TA</span>” - probably because I explained recursion using memes</li>
-</ul>
-<h3 id="also-did">Also Did:</h3>
-<ul>
-<li><strong>Software Engineering</strong> at a no-name science center (2012-2013)</li>
-<li><strong>Testing <span class="amp">&amp;</span> Breaking Software</strong> at Performance Lab (2011-2012)</li>
-<li>Made testing 12x faster by writing better <span class="caps">SQL</span> queries (from 3 days to 6 hours!)</li>
+<li><strong><a href="https://vzhukov.dev/posts/2025/mathematical-model-for-player-ranking">Table tennis player ranking</a></strong> — a maximum-likelihood model for ranking players, because arguing about who is better doesn’t converge</li>
+<li><strong><a href="https://github.com/zhukpm/scheme">scheme</a></strong> — a Scheme interpreter, written for the reason anyone writes a Scheme interpreter</li>
 </ul>
 <h2 id="education">Education</h2>
 <ul>
-<li><strong>MSc</strong> in Fundamental Informatics (fancy name for “I know computers”)</li>
+<li><strong>MSc</strong> in Fundamental Informatics <em>(the fundamental part turned out to be debugging)</em></li>
 <li><strong>BSc</strong> in Applied Math <span class="amp">&amp;</span> <span class="caps">CS</span></li>
 </ul>
-<h2 id="published-some-stuff">Published Some Stuff</h2>
-<p>Written several papers about <span class="caps">ML</span> in medicine, text classification, and making computers predict biological stuff. 
-You can find them on ResearchGate if you’re into that kind of bedtime reading.</p>
 <h2 id="random-achievements">Random Achievements</h2>
 <ul>
-<li>🔥 1000+ day LeetCode streak (yes, I solve C++ problems for fun)</li>
-<li>🎯 Completed Google FooBar challenge (got interviewed, didn’t get the job - timing wasn’t right)</li>
-<li>🔬 Did actual biolab research with real mice and everything</li>
+<li>🔥 <strong>1,750+ day LeetCode streak</strong> — yes, I still solve C++ problems for fun (<a href="https://vzhukov.dev/posts/2025/what-i-have-learned-during-my-1275-day-streak-on-leetcode">lessons from the streak</a>)</li>
+<li>🎯 <strong>Google FooBar</strong> — completed the challenge <em>(got interviewed, didn’t get the job — timing wasn’t right)</em></li>
+<li>🔬 <strong>Actual biolab research</strong> — with real mice and everything</li>
 </ul>
-<p><em>The full, boring, and detailed version is available upon request. Drop me a message on LinkedIn or via email!</em></p>
+<hr/>
+<p><em>The full, boring, and detailed version is available upon request. Drop me a message on <a href="https://www.linkedin.com/in/zhukpm/">LinkedIn</a> or via email.</em></p>
 </section>
 <footer class="post-info">
 <p>
             Last updated on
-            <time class="published" datetime="2025-08-12T10:45:00+02:00">        12th
-August 2025
+            <time class="published" datetime="2026-12-25T12:11:00+01:00">        25th
+December 2026
     </time>
 </p></footer>
 </main>
